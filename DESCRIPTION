@@ -16,3 +16,5 @@ Imports:
 Depends: 
     R (>= 3.5)
 LazyData: true
+URL: https://github.com/neelagarwal-med/vizwizard
+BugReports: https://github.com/neelagarwal-med/vizwizard/issues
